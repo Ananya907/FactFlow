@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/splashRoot"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+    android:gravity="center" android:background="#062338" android:fitsSystemWindows="true">
+    <com.example.factflow.NewsAnimationView android:layout_width="match_parent" android:layout_height="360dp"
+        android:importantForAccessibility="no"/>
+    <TextView android:id="@+id/appName" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Fact Flow" android:textColor="#FFFFFF" android:textSize="44sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/tagline" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="The world, as it happens" android:textColor="#17E3CC" android:textSize="17sp"/>
+</LinearLayout>
